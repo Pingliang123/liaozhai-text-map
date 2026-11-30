@@ -524,7 +524,7 @@
     {
       "path": "data-package.json",
       "bytes": 33077180,
-      "sha256": "0a224ec16a5dd4c57c5982969241c3861d465b19ae2d37b632aef229e3d75f0e"
+      "sha256": "6ce41bf649abd4ea0a0437c0bee6c9b78b6030d6ad12605b0b0d4d9be698a603"
     },
     {
       "path": "github-login.js",
@@ -634,7 +634,7 @@
     {
       "path": "assets/research-lab/data.json",
       "bytes": 18475301,
-      "sha256": "906d3dbab8b890bb730e332e98b6835425f044a3094a6972573715a7e8c746f1"
+      "sha256": "db4b0426b63b7266037e21d2f373902be4fcb7dd77ecaaeddcb04bdeaedaad12"
     },
     {
       "path": "assets/research-lab/edge-style.js",
@@ -739,7 +739,7 @@
     {
       "path": "assets/research-lab/topics.json",
       "bytes": 1609320,
-      "sha256": "8867e87ae99cf2a9f06e53939551e0d7cb37959b1f709d3c6389d7de439723ad"
+      "sha256": "36c7a9904e1b13eb48c0e5fe1553b2a620adf685a6424e479d0b3b8d3cf34ce9"
     },
     {
       "path": "assets/research-lab/tutorial-network.js",
@@ -811,7 +811,7 @@
     {
       "path": "data-package.json",
       "bytes": 33077180,
-      "sha256": "0a224ec16a5dd4c57c5982969241c3861d465b19ae2d37b632aef229e3d75f0e"
+      "sha256": "6ce41bf649abd4ea0a0437c0bee6c9b78b6030d6ad12605b0b0d4d9be698a603"
     },
     {
       "path": "data.html",
@@ -845,8 +845,8 @@
     },
     {
       "path": "research-data.zip",
-      "bytes": 39311413,
-      "sha256": "51814bbf5d9837fa7708c51934e57f18d1eb265cb0756eb892b04e944ac71607"
+      "bytes": 39311414,
+      "sha256": "62ef48994d56d4b4ae94544304b4aa0f415aab19ceed2e4b9fe98320d8a684d3"
     }
   ]
 }
