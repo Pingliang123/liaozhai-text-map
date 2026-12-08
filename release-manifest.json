@@ -524,7 +524,7 @@
     {
       "path": "data-package.json",
       "bytes": 33077180,
-      "sha256": "c19c82df9ea9995babf94024a5c2b60f384368cc974c808902f0e699f3c3fac0"
+      "sha256": "81abde8301bac8c649772552a6bb28eaaeeea3693fe9566b1cd64ffff2de57df"
     },
     {
       "path": "github-login.js",
@@ -543,8 +543,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 282798,
-      "sha256": "28243fa1f68728a32389eab4f5f8a0ff3c5fa769a5559d459cef8a918a9df055"
+      "bytes": 287453,
+      "sha256": "50bbf8b3deb73b1dafedf42fd12f6c13c006b346d85a8e3acc24d2a3da7868b3"
     },
     {
       "path": "assets/chapter-references.js",
@@ -634,7 +634,7 @@
     {
       "path": "assets/research-lab/data.json",
       "bytes": 18475301,
-      "sha256": "175992e0d4d28b06695aad27cae5ef9c214bcd008536ee4c14a2e28bc4779e38"
+      "sha256": "efecf312bd7d5810c2daaa2165cff8e9ef113bdb9fda27ad727f17d943d36685"
     },
     {
       "path": "assets/research-lab/edge-style.js",
@@ -739,7 +739,7 @@
     {
       "path": "assets/research-lab/topics.json",
       "bytes": 1609320,
-      "sha256": "206b09397e6372746efca99a6ebdd7a951841dbc5f92c12e12879d95160728e1"
+      "sha256": "810cbb8958b2c3d13ddf5cef324f6bf5c14e3ca11c71b69d8c80f5f357701ca5"
     },
     {
       "path": "assets/research-lab/tutorial-network.js",
@@ -800,6 +800,11 @@
       "path": "assets/type-snapshot-recovery.js",
       "bytes": 281,
       "sha256": "f60e42fffdfceacbea32f916fb4a4de3fd1cd016a96d53174826e80838f427f4"
+    },
+    {
+      "path": "assets/spatial-hit-report.js",
+      "bytes": 4893,
+      "sha256": "c9b57044ea48b8ffdf76d8a108423d449467b869b8e01fd299219cdbe3a2619a"
     }
   ],
   "artifacts": [
@@ -811,7 +816,7 @@
     {
       "path": "data-package.json",
       "bytes": 33077180,
-      "sha256": "c19c82df9ea9995babf94024a5c2b60f384368cc974c808902f0e699f3c3fac0"
+      "sha256": "81abde8301bac8c649772552a6bb28eaaeeea3693fe9566b1cd64ffff2de57df"
     },
     {
       "path": "data.html",
@@ -835,8 +840,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 282798,
-      "sha256": "28243fa1f68728a32389eab4f5f8a0ff3c5fa769a5559d459cef8a918a9df055"
+      "bytes": 287453,
+      "sha256": "50bbf8b3deb73b1dafedf42fd12f6c13c006b346d85a8e3acc24d2a3da7868b3"
     },
     {
       "path": "manual-revisions.json",
@@ -845,8 +850,8 @@
     },
     {
       "path": "research-data.zip",
-      "bytes": 39311413,
-      "sha256": "6762a81c522f207709d55282ebb03465d5411aae7d8b7a8af436725161f07747"
+      "bytes": 39314886,
+      "sha256": "0fe5bca3bdf3c864105f5654b5d7774ab210eaf16e01f02e7b1cce9f14e47968"
     }
   ]
 }
